@@ -1,0 +1,21 @@
+services:
+  esusu-confam-db:
+    image: postgres:15
+    ports:
+      - 5438:5432
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: esusu_confam_db
+    networks:
+      - esusu-confam
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+networks:
+  esusu-confam:
+    name: esusu-confam
+
+volumes:
+  postgres:
+    name: esusu-confam-postgres-db
