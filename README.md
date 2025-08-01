@@ -142,7 +142,7 @@ A REST API for Esusu Confam Ltd. built with **NestJS**, **Prisma**, and **Postgr
 
 ## Postman Testing
 
-- **Collection URL**: [https://documenter.getpostman.com/view/47255212/2sB3BALXb2](https://documenter.getpostman.com/view/47255212/2sB3BALXb2)
+- **Collection URL**: [https://www.postman.com/tegacodes/workspace/tega-dev/environment/47255212-6e8ab0ee-9234-474a-9ccb-2e8969f3b69f?action=share&creator=47255212](https://www.postman.com/tegacodes/workspace/tega-dev/environment/47255212-6e8ab0ee-9234-474a-9ccb-2e8969f3b69f?action=share&creator=47255212)
 - **Environment**: Import `Esusu_Confam_Environment.postman_environment.json` into Postman.
 - **Usage**:
   1. Set `baseUrl` in the Postman environment to the API URL (e.g., `http://localhost:3000` or deployed URL).
